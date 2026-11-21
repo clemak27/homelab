@@ -58,3 +58,6 @@ requests for updating dependencies.
 
 There are also a few configs for linting and corresponding github-actions that
 lint new pull requests.
+
+This repo also contains the config for a headless Pine64 RockPro64 solely for
+running music-assistant.
