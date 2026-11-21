@@ -116,6 +116,15 @@ extends = "nix:image"
 depends = ["hl-agent-01:build"]
 vars = { host = "hl-agent-01" }
 
+[tasks."hl-music:build"]
+extends = "nix:build"
+vars = { host = "hl-music" }
+
+[tasks."hl-music:deploy"]
+extends = "nix:deploy"
+depends = ["hl-music:build"]
+vars = { host = "hl-music", ip = "192.168.178.106" }
+
 ## other tasks
 
 [tasks."upgrade"]
@@ -126,6 +135,7 @@ mise r hl-server:deploy
 mise r hl-agent-00:build
 mise r hl-agent-00:deploy
 mise r hl-agent-01:deploy
+mise r hl-music:deploy
 kubectl wait --for=condition=Ready node --all --timeout=10m
 kubectl scale -n media deployments.apps -l requires-nfs=true --replicas 1 || :
 mise r cleanup-pods
