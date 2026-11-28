@@ -40,7 +40,7 @@ ingress:
       cert-manager.io/cluster-issuer: letsencrypt-production
       cert-manager.io/private-key-algorithm: ECDSA
     hosts:
-      - host: zigbee2mqtt.wallstreet30.cc
+      - host: &host "{{ .Release.Name }}.wallstreet30.cc"
         paths:
           - path: /
             pathType: Prefix
@@ -49,8 +49,8 @@ ingress:
               port: http
     tls:
       - hosts:
-          - zigbee2mqtt.wallstreet30.cc
-        secretName: zigbee2mqtt-tls
+          - *host
+        secretName: "{{ .Release.Name }}-tls"
 
 persistence:
   config:
