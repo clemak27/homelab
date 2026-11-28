@@ -58,7 +58,7 @@ ingress:
       cert-manager.io/cluster-issuer: letsencrypt-production
       cert-manager.io/private-key-algorithm: ECDSA
     hosts:
-      - host: slskd.wallstreet30.cc
+      - host: &host "{{ .Release.Name }}.wallstreet30.cc"
         paths:
           - path: /
             pathType: Prefix
@@ -67,8 +67,8 @@ ingress:
               port: http
     tls:
       - hosts:
-          - slskd.wallstreet30.cc
-        secretName: slskd-tls
+          - *host
+        secretName: "{{ .Release.Name }}-tls"
 
 configMaps:
   slskd-config:

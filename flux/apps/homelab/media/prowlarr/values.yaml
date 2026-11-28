@@ -34,7 +34,7 @@ ingress:
       cert-manager.io/cluster-issuer: letsencrypt-production
       cert-manager.io/private-key-algorithm: ECDSA
     hosts:
-      - host: prowlarr.wallstreet30.cc
+      - host: &host "{{ .Release.Name }}.wallstreet30.cc"
         paths:
           - path: /
             pathType: Prefix
@@ -43,8 +43,8 @@ ingress:
               port: http
     tls:
       - hosts:
-          - prowlarr.wallstreet30.cc
-        secretName: prowlarr-tls
+          - *host
+        secretName: "{{ .Release.Name }}-tls"
 
 persistence:
   config:
