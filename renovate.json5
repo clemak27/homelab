@@ -137,6 +137,16 @@
         ":semanticCommitScopeDisabled"
       ],
       "semanticCommitType": "ci"
+    },
+    {
+      "matchFileNames": [
+        "jdx/mise-action"
+      ],
+      "matchUpdateTypes": [
+        "minor",
+        "patch"
+      ],
+      "automerge": true
     }
   ],
   "customManagers": [
