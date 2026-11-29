@@ -139,7 +139,7 @@
       "semanticCommitType": "ci"
     },
     {
-      "matchFileNames": [
+      "matchPackageNames": [
         "jdx/hk",
         "jdx/mise-action"
       ],
