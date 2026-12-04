@@ -12,7 +12,7 @@
           inputs.sops-nix.nixosModules.sops
         ];
 
-        sops.defaultSopsFile = ./secrets.yaml;
+        sops.defaultSopsFile = ./secrets.enc.yaml;
         sops.age.keyFile = "/home/clemens/key.txt";
         sops.age.generateKey = false;
       };
