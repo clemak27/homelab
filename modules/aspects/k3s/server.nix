@@ -66,6 +66,7 @@
                 annotations:
                   cert-manager.io/cluster-issuer: letsencrypt-production
                   cert-manager.io/private-key-algorithm: ECDSA
+                  cert-manager.io/private-key-size: "521"
                 listeners:
                   web:
                     namespacePolicy:

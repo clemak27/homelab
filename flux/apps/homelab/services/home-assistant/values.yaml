@@ -31,6 +31,7 @@ ingress:
       ingress.kubernetes.io/ssl-redirect: "true"
       cert-manager.io/cluster-issuer: letsencrypt-production
       cert-manager.io/private-key-algorithm: ECDSA
+      cert-manager.io/private-key-size: "521"
     hosts:
       - host: &host "{{ .Release.Name }}.wallstreet30.cc"
         paths:
