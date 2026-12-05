@@ -58,6 +58,7 @@ nix flake check -L --no-build
 [tasks."nix:refresh-flake"]
 run = """
 nix run .#write-flake
+nix flake lock
 """
 
 [tasks."nix:update-flake"]
