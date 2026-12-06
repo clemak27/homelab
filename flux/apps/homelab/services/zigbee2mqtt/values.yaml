@@ -2,6 +2,15 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/bjw-s-labs/helm-charts/refs/heads/main/charts/other/app-template/values.schema.json
 controllers:
   main:
+    initContainers:
+      wait-for-mqtt:
+        image:
+          repository: nixery.dev/shell/busybox/mosquitto
+          tag: latest
+        args:
+          - bash
+          - -c
+          - "set -x; until mosquitto_pub -h mqtt.services.svc.cluster.local -p 1883 -t init/probe -m ok; do sleep 5; done"
     containers:
       zigbee2mqtt:
         image:
