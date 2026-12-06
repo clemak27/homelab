@@ -116,6 +116,8 @@ extends = "nix:image"
 depends = ["hl-agent-01:build"]
 vars = { host = "hl-agent-01" }
 
+### hl-music
+
 [tasks."hl-music:build"]
 extends = "nix:build"
 vars = { host = "hl-music" }
@@ -124,6 +126,11 @@ vars = { host = "hl-music" }
 extends = "nix:deploy"
 depends = ["hl-music:build"]
 vars = { host = "hl-music", ip = "192.168.178.106" }
+
+[tasks."hl-music:image"]
+extends = "nix:image"
+depends = ["hl-music:build"]
+vars = { host = "hl-music" }
 
 ## other tasks
 
