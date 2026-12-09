@@ -11,7 +11,7 @@ spec:
       template:
         spec:
           containers:
-            - image: renovate/renovate:45.23.2
+            - image: renovate/renovate:45.24.1
               name: renovate
               env:
                 - name: RENOVATE_PLATFORM
