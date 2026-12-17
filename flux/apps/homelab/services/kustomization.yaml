@@ -8,6 +8,7 @@ resources:
   - ./forgejo
   - ./home-assistant
   - ./karakeep
+  - ./lantern
   - ./mealie
   - ./miniflux
   - ./mqtt
