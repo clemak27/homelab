@@ -17,7 +17,8 @@
     ]
   },
   "ignoreDeps": [
-    "docker.io/factoriotools/factorio"
+    "docker.io/factoriotools/factorio",
+    "jactionlint"
   ],
   "packageRules": [
     {
