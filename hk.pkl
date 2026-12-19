@@ -2,7 +2,7 @@ amends "hk:/Config.pkl"
 import "hk:/Builtins.pkl"
 
 local linters = new Mapping<String, Step> {
-    ["jactionlint"] = Builtins.jactionlint
+    ["arbitre"] = Builtins.arbitre
     ["flux:test"] {
         glob = List("**/*.yaml", "**/*.yml")
         check = "mise run flux:test"
