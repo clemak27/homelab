@@ -59,7 +59,7 @@ spec:
       podspec-default.yaml: |-
         containers:
           - name: main
-            image: ghcr.io/bjw-s-labs/forgejo-runner:ubuntu-24.04
+            image: ghcr.io/bjw-s-labs/forgejo-runner:ubuntu-26.04
             env:
               - name: DEBIAN_FRONTEND
                 value: noninteractive
@@ -80,7 +80,7 @@ spec:
       podspec-large.yaml: |-
         containers:
           - name: main
-            image: ghcr.io/bjw-s-labs/forgejo-runner:ubuntu-24.04
+            image: ghcr.io/bjw-s-labs/forgejo-runner:ubuntu-26.04
             env:
               - name: DEBIAN_FRONTEND
                 value: noninteractive
@@ -101,7 +101,7 @@ spec:
       podspec-xl.yaml: |-
         containers:
           - name: main
-            image: ghcr.io/bjw-s-labs/forgejo-runner:ubuntu-24.04
+            image: ghcr.io/bjw-s-labs/forgejo-runner:ubuntu-26.04
             env:
               - name: DEBIAN_FRONTEND
                 value: noninteractive
