@@ -4,6 +4,7 @@ kind: Kustomization
 resources:
   - ./namespace.yaml
   - ./repositories.yaml
+  - ./atuin-sync
   - ./cloudflare-ddns
   - ./forgejo
   - ./home-assistant
