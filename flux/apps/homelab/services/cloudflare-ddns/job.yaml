@@ -1,0 +1,29 @@
+---
+apiVersion: batch/v1
+kind: CronJob
+metadata:
+  name: cloudflare-ddns
+spec:
+  schedule: '*/15 * * * *'
+  concurrencyPolicy: Forbid
+  jobTemplate:
+    spec:
+      template:
+        spec:
+          containers:
+            - image: forgejo.wallstreet30.cc/clemak27/cf-ddns:0.1.0
+              name: cloudflare-ddns
+              env:
+                - name: TZ
+                  value: Europe/Vienna
+                - name: API_KEY
+                  valueFrom:
+                    secretKeyRef:
+                      key: api-key
+                      name: cloudflare-api
+                - name: ZONE
+                  valueFrom:
+                    secretKeyRef:
+                      key: zone
+                      name: cloudflare-api
+          restartPolicy: Never
