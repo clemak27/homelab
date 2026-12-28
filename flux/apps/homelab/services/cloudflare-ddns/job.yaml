@@ -11,7 +11,7 @@ spec:
       template:
         spec:
           containers:
-            - image: forgejo.wallstreet30.cc/clemak27/cf-ddns:0.2.0
+            - image: forgejo.wallstreet30.cc/clemak27/cf-ddns:0.2.1
               name: cloudflare-ddns
               env:
                 - name: TZ
@@ -21,9 +21,9 @@ spec:
                     secretKeyRef:
                       key: api-key
                       name: cloudflare-api
-                - name: ZONE
+                - name: ZONE_ID
                   valueFrom:
                     secretKeyRef:
-                      key: zone
+                      key: zone_id
                       name: cloudflare-api
           restartPolicy: Never
