@@ -11,7 +11,7 @@ spec:
       template:
         spec:
           containers:
-            - image: forgejo.wallstreet30.cc/clemak27/cf-ddns:0.1.0
+            - image: forgejo.wallstreet30.cc/clemak27/cf-ddns:0.2.0
               name: cloudflare-ddns
               env:
                 - name: TZ
