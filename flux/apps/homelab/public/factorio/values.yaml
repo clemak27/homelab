@@ -7,7 +7,7 @@ controllers:
       factorio:
         image:
           repository: docker.io/factoriotools/factorio
-          tag: 2.1.28
+          tag: 2.1.28-rootless
         resources:
           limits:
             memory: &mem 2Gi
@@ -17,6 +17,7 @@ controllers:
           TZ: Europe/Vienna
           DLC_SPACE_AGE: true
           GENERATE_NEW_SAVE: true
+          SAVE_NAME: "fritattensuppe_mp_2"
           LOAD_LATEST_SAVE: true
           PORT: 32700
 
@@ -49,31 +50,3 @@ persistence:
     globalMounts:
       - path: /factorio
         readOnly: false
-#   lists:
-#     enabled: true
-#     type: configMap
-#     name: factorio-lists
-#     globalMounts:
-#       - path: /factorio/config/server-whitelist.json
-#   settings:
-#     enabled: true
-#     type: secret
-#     name: factorio-server-settings
-#     globalMounts:
-#       - path: /factorio/config/server-settings.json
-#
-# configMaps:
-#   factorio-lists:
-#     enabled: true
-#     forceRename: factorio-lists
-#     data:
-#       server-whitelist.json: |
-#         [
-#           "clemak27"
-#         ]
-#       server-banlist.json: |
-#         []
-#       server-adminlist.json: |
-#         [
-#           "clemak27"
-#         ]

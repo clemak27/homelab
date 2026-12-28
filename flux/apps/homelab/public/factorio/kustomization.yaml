@@ -4,7 +4,6 @@ kind: Kustomization
 namespace: public
 resources:
   - dns.yaml
-  # - factorio-server-settings.enc.yaml
   - release.yaml
 configMapGenerator:
   - name: factorio-values
