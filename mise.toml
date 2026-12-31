@@ -1,6 +1,6 @@
 [tools]
 sops = "3.13.3"
-dyff = "1.13.0"
+dyff = "1.13.1"
 flux2 = "2.10.2"
 helm = "4.3.3"
 "github:ifd3f/caligula" = "0.5.0"
