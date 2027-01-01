@@ -15,7 +15,7 @@ controllers:
       zigbee2mqtt:
         image:
           repository: docker.io/koenkk/zigbee2mqtt
-          tag: 2.14.4
+          tag: 2.15.0
         env:
           TZ: Europe/Vienna
           ZIGBEE2MQTT_CONFIG_MQTT_BASE_TOPIC: zigbee2mqtt
